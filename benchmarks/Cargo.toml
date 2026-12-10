@@ -1,0 +1,15 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "benchmarks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+description = "Gas/resource-cost benchmarks for ICTP contracts (issue #53)."
+
+[dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+matching-engine = { path = "../contracts/matching-engine" }
+trade-settlement = { path = "../contracts/trade-settlement" }
+governance = { path = "../contracts/governance" }

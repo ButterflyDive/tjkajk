@@ -1,0 +1,19 @@
+[package]
+name = "risk-management"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+shared-auth = { path = "../shared-auth" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+# Tests deploy an access-control contract to grant roles from.
+access-control = { path = "../access-control" }

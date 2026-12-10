@@ -1,0 +1,23 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[workspace]
+resolver = "2"
+members = ["contracts/*", "integration-tests", "benchmarks"]
+
+[workspace.package]
+version = "0.1.1"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/Chulilee/InterChangableTrade-Protocol"
+
+[workspace.dependencies]
+soroban-sdk = "22"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true
